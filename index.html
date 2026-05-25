@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شامنا الأصلي IPTV</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Cairo',sans-serif;margin:0;background:#0b0b0b;color:#fff}
+header{background:linear-gradient(90deg,#4B0082,#6a0dad);padding:25px;text-align:center}
+header img{width:120px}
+h1{color:#FFD700;margin:10px 0}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(180deg,#111,#000)}
+.hero h1{font-size:38px}
+.btn{background:#FFD700;color:#000;padding:12px 25px;border:none;border-radius:30px;cursor:pointer;font-weight:bold;transition:.3s}
+.btn:hover{background:#fff}
+.section{padding:60px 20px;text-align:center}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.feature{background:#1a1a1a;padding:25px;border-radius:15px;transition:.3s}
+.feature:hover{transform:translateY(-10px);background:#222}
+.pricing{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
+.card{background:#141414;padding:25px;border-radius:15px;width:230px;transition:.3s;border:1px solid #333}
+.card:hover{transform:scale(1.05);border-color:#FFD700}
+.price{font-size:28px;margin:10px 0;color:#FFD700}
+.pay-btn{margin-top:10px;background:#0070ba;color:#fff;padding:10px;border-radius:20px;display:block;text-decoration:none}
+.pay-btn:hover{background:#005c99}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.review{background:#1a1a1a;padding:20px;border-radius:15px}
+.countdown{font-size:22px;color:#FFD700;margin-top:10px}
+.whatsapp{position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;padding:18px;border-radius:50%;font-size:22px;text-decoration:none;box-shadow:0 4px 15px rgba(37,211,102,0.4);z-index:9999;transition:all 0.3s ease;display:flex;align-items:center;justify-content:center;width:22px;height:22px}
+.whatsapp:hover{transform:scale(1.1) rotate(-10deg);box-shadow:0 6px 20px rgba(37,211,102,0.6)}
+.telegram-float{position:fixed;bottom:20px;right:20px;background:#0088cc;color:#fff;padding:18px;border-radius:50%;text-decoration:none;box-shadow:0 4px 15px rgba(0,136,204,0.4);z-index:9999;transition:all 0.3s ease;display:flex;align-items:center;justify-content:center;width:22px;height:22px}
+.telegram-float:hover{transform:scale(1.1) rotate(10deg);box-shadow:0 6px 20px rgba(0,136,204,0.6)}
+.telegram-section{background:linear-gradient(135deg,#111,#181125);border-top:1px solid #222;border-bottom:1px solid #222;margin:40px 0;padding:60px 20px;text-align:center}
+.telegram-container{max-width:900px;margin:0 auto;padding:0 20px}
+.telegram-info h2{color:#FFD700;font-size:28px;margin-bottom:15px}
+.telegram-info p{color:#ccc;font-size:16px;line-height:1.6;max-width:600px;margin:0 auto 30px auto}
+.telegram-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:25px}
+.tg-link-card{background:#141414;border:1px solid #333;border-radius:12px;padding:20px;display:flex;align-items:center;text-decoration:none;color:#fff;transition:all 0.3s ease;text-align:right}
+.tg-link-card:hover{transform:translateY(-5px);border-color:#0088cc;box-shadow:0 5px 15px rgba(0,136,204,0.2)}
+.tg-link-icon{background:rgba(0,136,204,0.1);color:#0088cc;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-left:15px;flex-shrink:0}
+.tg-link-card:hover .tg-link-icon{background:#0088cc;color:#fff}
+.tg-link-text h4{margin:0 0 5px 0;font-size:18px;color:#fff}
+.tg-link-text span{font-size:13px;color:#aaa;display:block;line-height:1.4}
+.hero-buttons{display:flex;justify-content:center;gap:15px;margin-top:20px;flex-wrap:wrap}
+.btn-whatsapp-hero{background:#25D366;color:#fff}
+.btn-whatsapp-hero:hover{background:#fff;color:#25D366}
+.btn-telegram-hero{background:#0088cc;color:#fff}
+.btn-telegram-hero:hover{background:#fff;color:#0088cc}
+.card-contact{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.card-contact .btn{padding:8px 15px;font-size:14px;border-radius:20px;width:100%}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#20ba5a;color:#fff}
+.btn-tg{background:#0088cc;color:#fff}
+.btn-tg:hover{background:#0077b3;color:#fff}
+footer{padding:20px;text-align:center;background:#111;opacity:.7}
+</style>
+</head>
+<body><header>
+<img src="logo.png" alt="شامنا">
+<h1>شامنا الأصلي</h1>
+<p>شاشة الأسرة العربية</p>
+</header><section class="hero">
+<h1>أفضل تجربة IPTV بجودة عالية 🔥</h1>
+<p>قنوات - أفلام - مسلسلات - رياضة بدون تقطيع</p>
+<div class="countdown" id="countdown"></div>
+<div class="hero-buttons">
+  <button class="btn btn-whatsapp-hero" onclick="window.open('https://wa.me/905616155600')">اشترك عبر واتساب</button>
+  <button class="btn btn-telegram-hero" onclick="window.open('https://t.me/iptvshamnabot')">اشترك عبر تلجرام</button>
+</div>
+</section><section class="section">
+<h2>مميزات الخدمة</h2>
+<div class="features">
+<div class="feature">📺 أكثر من 8000 قناة</div>
+<div class="feature">⚽ باقة رياضية + كأس العالم</div>
+<div class="feature">🎬 10000+ فيلم</div>
+<div class="feature">📺 Netflix - Hulu - Prime Video</div>
+<div class="feature">🎭 6000+ مسلسل</div>
+<div class="feature">🔥 Shahid - WatchIt - Netflix</div>
+</div>
+</section><section class="section">
+<h2>آراء العملاء ⭐</h2>
+<div class="reviews">
+<div class="review">"أفضل اشتراك جربته، بدون تقطيع 👌"</div>
+<div class="review">"جودة عالية وسعر ممتاز 🔥"</div>
+<div class="review">"خدمة سريعة ودعم رائع 💯"</div>
+</div>
+</section><section class="section">
+<h2>اختر باقتك</h2>
+<div class="pricing"><div class="card">
+<h3>سنتين</h3>
+<div class="price">35$</div>
+<a class="pay-btn" href="https://paypal.me/Mohamad3id/35" target="_blank">الدفع عبر PayPal</a>
+<div class="card-contact">
+  <button class="btn btn-wa" onclick="subscribeWhatsApp('سنتين')">اشترك الآن</button>
+  <button class="btn btn-tg" onclick="window.open('https://t.me/iptvshamnabot')">تواصل تلجرام</button>
+</div>
+</div><div class="card">
+<h3>سنة</h3>
+<div class="price">20$</div>
+<a class="pay-btn" href="https://paypal.me/Mohamad3id/20" target="_blank">الدفع عبر PayPal</a>
+<div class="card-contact">
+  <button class="btn btn-wa" onclick="subscribeWhatsApp('سنة')">اشترك الآن</button>
+  <button class="btn btn-tg" onclick="window.open('https://t.me/iptvshamnabot')">تواصل تلجرام</button>
+</div>
+</div><div class="card">
+<h3>6 أشهر</h3>
+<div class="price">15$</div>
+<a class="pay-btn" href="https://paypal.me/Mohamad3id/15" target="_blank">الدفع عبر PayPal</a>
+<div class="card-contact">
+  <button class="btn btn-wa" onclick="subscribeWhatsApp('6 أشهر')">اشترك الآن</button>
+  <button class="btn btn-tg" onclick="window.open('https://t.me/iptvshamnabot')">تواصل تلجرام</button>
+</div>
+</div><div class="card">
+<h3>3 أشهر</h3>
+<div class="price">10$</div>
+<a class="pay-btn" href="https://paypal.me/Mohamad3id/10" target="_blank">الدفع عبر PayPal</a>
+<div class="card-contact">
+  <button class="btn btn-wa" onclick="subscribeWhatsApp('3 أشهر')">اشترك الآن</button>
+  <button class="btn btn-tg" onclick="window.open('https://t.me/iptvshamnabot')">تواصل تلجرام</button>
+</div>
+</div></div>
+</section>
+
+<section class="section telegram-section">
+  <div class="telegram-container">
+    <div class="telegram-info">
+      <h2>تواصل معنا واشترك عبر تلجرام 📢</h2>
+      <p>يسعدنا إطلاق البوت التفاعلي وقناة التحديثات الرسمية لتسهيل خدمتكم وتوفير تجربة اشتراك ذكية ومباشرة.</p>
+      <div class="telegram-actions">
+        <a href="https://t.me/iptvshamnabot" target="_blank" class="tg-link-card">
+          <div class="tg-link-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15.82-.7 3.99-1 5.56-.12.61-.35.81-.57.83-.48.04-.84-.32-1.3-.62-.73-.48-1.14-.78-1.85-1.25-.82-.53-.29-.83.18-1.32.12-.13 2.27-2.08 2.31-2.27.01-.02.01-.11-.04-.15-.05-.04-.13-.03-.18-.02-.08.02-1.33.84-3.76 2.48-.36.24-.68.36-.97.35-.32-.01-.94-.18-1.4-.33-.56-.18-1-.28-.96-.6.02-.17.25-.34.69-.51 2.7-1.18 4.51-1.95 5.41-2.33 2.58-1.07 3.11-1.25 3.46-1.26.08 0 .25.02.36.11.09.08.12.19.13.27 0 .06-.01.12-.02.18z"/>
+            </svg>
+          </div>
+          <div class="tg-link-text">
+            <h4>بوت تلجرام التفاعلي</h4>
+            <span>للاشتراك السريع، تفعيل الباقات، والدعم الفني المباشر</span>
+          </div>
+        </a>
+        <a href="https://t.me/iptvshamnabot" target="_blank" class="tg-link-card">
+          <div class="tg-link-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-4H6V10h12v2zm0-4H6V6h12v2z"/>
+            </svg>
+          </div>
+          <div class="tg-link-text">
+            <h4>قناة التحديثات والجديد</h4>
+            <span>لمتابعة آخر العروض، القنوات المضافة، وجداول المباريات</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/905616155600" target="_blank">💬</a>
+<a class="telegram-float" href="https://t.me/iptvshamnabot" target="_blank">
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15.82-.7 3.99-1 5.56-.12.61-.35.81-.57.83-.48.04-.84-.32-1.3-.62-.73-.48-1.14-.78-1.85-1.25-.82-.53-.29-.83.18-1.32.12-.13 2.27-2.08 2.31-2.27.01-.02.01-.11-.04-.15-.05-.04-.13-.03-.18-.02-.08.02-1.33.84-3.76 2.48-.36.24-.68.36-.97.35-.32-.01-.94-.18-1.4-.33-.56-.18-1-.28-.96-.6.02-.17.25-.34.69-.51 2.7-1.18 4.51-1.95 5.41-2.33 2.58-1.07 3.11-1.25 3.46-1.26.08 0 .25.02.36.11.09.08.12.19.13.27 0 .06-.01.12-.02.18z"/>
+  </svg>
+</a>
+
+<footer>
+© 2026 شامنا الأصلي | جميع الحقوق محفوظة
+</footer><script>
+// countdown 24h offer
+let end = new Date().getTime() + (24*60*60*1000);
+setInterval(()=>{
+let now = new Date().getTime();
+let d = end - now;
+let h = Math.floor((d%(1000*60*60*24))/(1000*60*60));
+let m = Math.floor((d%(1000*60*60))/(1000*60));
+let s = Math.floor((d%(1000*60))/1000);
+document.getElementById("countdown").innerHTML = "عرض محدود ينتهي خلال: " + h+":"+m+":"+s;
+},1000);
+
+function subscribeWhatsApp(packageName) {
+  const message = "اريد الاشتراك بسيرفر شامنا الباقة " + packageName;
+  const url = "https://wa.me/905616155600?text=" + encodeURIComponent(message);
+  window.open(url, '_blank');
+}
+</script></body>
+</html>
