@@ -3,6 +3,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>شامنا الأصلي IPTV</title>
+<meta name="description" content="اشترك في شامنا الأصلي IPTV واستمتع بأكثر من 8000 قناة، أفلام ومسلسلات، وباقة رياضية بجودة عالية بدون تقطيع. اشترك الآن عبر واتساب أو تلجرام.">
+<meta property="og:title" content="شامنا الأصلي IPTV">
+<meta property="og:description" content="أفضل تجربة IPTV بجودة عالية: قنوات، أفلام، مسلسلات، رياضة بدون تقطيع.">
+<meta property="og:image" content="logo.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="شامنا الأصلي IPTV">
+<meta name="twitter:description" content="أفضل تجربة IPTV بجودة عالية: قنوات، أفلام، مسلسلات، رياضة بدون تقطيع.">
+<meta name="twitter:image" content="logo.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>
 body{font-family:'Cairo',sans-serif;margin:0;background:#0b0b0b;color:#fff}
@@ -273,15 +286,22 @@ footer{padding:20px;text-align:center;background:#111;opacity:.7}
 </footer>
 
 <script>
-let end = new Date().getTime() + (24*60*60*1000);
-setInterval(()=>{
+let end = new Date("2026-07-13T23:59:59").getTime();
+function updateCountdown(){
 let now = new Date().getTime();
 let d = end - now;
+if(d <= 0){
+document.getElementById("countdown").innerHTML = "انتهى العرض المحدود";
+return;
+}
+let days = Math.floor(d/(1000*60*60*24));
 let h = Math.floor((d%(1000*60*60*24))/(1000*60*60));
 let m = Math.floor((d%(1000*60*60))/(1000*60));
 let s = Math.floor((d%(1000*60))/1000);
-document.getElementById("countdown").innerHTML = "عرض محدود ينتهي خلال: " + h+":"+m+":"+s;
-},1000);
+document.getElementById("countdown").innerHTML = "عرض محدود ينتهي خلال: " + days+"ي "+h+":"+m+":"+s;
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
 
 function subscribeWhatsApp(packageName) {
   const message = "اريد الاشتراك بسيرفر شامنا الباقة " + packageName;
